@@ -1,14 +1,89 @@
 body {
-  font-family: system-ui, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   margin: 0;
   background: #f9fafb;
   color: #111827;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 button {
   cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
 }
 
 input, textarea, select, button {
   font-family: inherit;
+}
+
+input[type="file"] {
+  padding: 0.5rem;
+  border: 2px dashed #d1d5db;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  background: #f9fafb;
+  width: 100%;
+}
+
+input[type="file"]:hover {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+select {
+  cursor: pointer;
+}
+
+select:hover {
+  border-color: #9ca3af;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  div[style*="grid-template-columns:1fr 1fr 2fr"] {
+    grid-template-columns: 1fr !important;
+  }
 }
